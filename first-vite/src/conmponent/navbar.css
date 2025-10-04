@@ -1,0 +1,17 @@
+body {
+    background-color: lightgrey;
+}
+
+ul {
+    display: flex;
+}
+
+li {
+    list-style: none;
+    margin-right: 20px;
+}
+
+.nav {
+    background-color: blue;
+    padding: 25px;
+}
